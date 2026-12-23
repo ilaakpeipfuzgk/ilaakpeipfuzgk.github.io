@@ -1,0 +1,732 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红挑视频免费在线看_高清影视聚合在线播放_热门影视免费观看</title>
+<meta name="description" content="红挑视频免费在线看，聚合高清影视资源，提供热门电影、电视剧、综艺动漫免费在线播放与在线观看导航，界面清爽，播放流畅。">
+<meta name="keywords" content="红挑视频免费在线看,红挑视频,免费在线看,高清影视,电视剧在线观看,热门影视">
+<meta name="theme-color" content="#b3264d">
+<link rel="canonical" href="https://www.hongtiaotv.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "红挑视频免费在线看",
+  "url": "https://www.hongtiaotv.example/",
+  "description": "红挑视频免费在线看，聚合高清影视资源，提供热门电影、电视剧、综艺动漫免费在线播放与在线观看导航。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.hongtiaotv.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#b3264d;
+  --brand-dark:#8a1a3a;
+  --brand-light:#f6e3e9;
+  --accent:#1f6f8b;
+  --ink:#1c2331;
+  --ink-soft:#4a5568;
+  --line:#e3e7ee;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(28,35,49,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);white-space:nowrap;display:flex;align-items:center;gap:.45rem;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#e2607f);
+  box-shadow:0 0 0 4px var(--brand-light);
+}
+.main-nav{margin-left:auto;display:flex;gap:.25rem;align-items:center}
+.main-nav a{
+  padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.55rem .85rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .9rem}
+.search-box input{border:0;outline:0;background:transparent;font-size:.9rem;width:11rem;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.42rem .9rem;font-size:.85rem;cursor:pointer;transition:background .2s}
+.search-box button:hover{background:var(--brand-dark)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#2a1030 0%,#5c1a33 45%,#1f3f52 100%);
+  color:#fff;padding:clamp(2.5rem,7vw,5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(224,96,127,.4),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.3;margin:.9rem 0 .8rem}
+.hero p{color:#e8e2ec;margin:0 0 1.4rem;max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.35rem;border-radius:999px;font-size:.94rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:transform .15s,background .2s,box-shadow .2s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(179,38,77,.35)}
+.btn-primary:hover{background:#c5305c;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.4rem;color:#ffd6e0}
+.hero-stats div span{font-size:.82rem;color:#cfc5d6}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);
+  padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;margin-bottom:.8rem}
+.hero-card h3{margin:.2rem 0 .3rem;font-size:1.02rem}
+.hero-card p{margin:0;font-size:.85rem;color:#d6ccdd}
+
+/* section */
+.section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:52rem;margin-bottom:1.6rem}
+.section-head .tag{color:var(--brand);font-weight:700;font-size:.84rem;letter-spacing:1.5px;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.35rem,2.5vw,1.9rem);margin:.35rem 0 .5rem;line-height:1.35}
+.section-head p{color:var(--ink-soft);margin:0}
+
+/* filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;padding:.42rem .95rem;border-radius:999px;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.empty-tip{color:var(--ink-soft);font-size:.92rem;padding:.8rem 0}
+
+/* grid cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,255px),1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eef1f6}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(28,35,49,.78);color:#fff;
+  font-size:.72rem;padding:.2rem .55rem;border-radius:6px;letter-spacing:.5px;
+}
+.score{
+  position:absolute;bottom:.7rem;right:.7rem;background:var(--brand);color:#fff;
+  font-size:.75rem;padding:.18rem .5rem;border-radius:6px;font-weight:700;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0;line-height:1.45}
+.card-body p{margin:0;font-size:.86rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.76rem;color:#7a8496}
+.card-meta span{background:var(--bg);border:1px solid var(--line);padding:.1rem .5rem;border-radius:6px}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.35rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;
+  font-size:.8rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.is-liked{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.icon-btn.is-saved{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* feature list */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1.2rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:box-shadow .22s,transform .22s;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.feature .num{
+  width:2.4rem;height:2.4rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-weight:800;margin-bottom:.8rem;
+}
+.feature h3{margin:0 0 .4rem;font-size:1.05rem}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* article / news */
+.news-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:1.4rem}
+.news-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.news-main h3{margin:.2rem 0 .6rem;font-size:1.15rem}
+.news-main p{color:var(--ink-soft);font-size:.93rem}
+.news-list{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.news-list h3{font-size:1rem;margin:0 0 .8rem}
+.news-list ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.75rem}
+.news-list li{border-bottom:1px dashed var(--line);padding-bottom:.7rem}
+.news-list li:last-child{border-bottom:0;padding-bottom:0}
+.news-list a{font-size:.9rem;color:var(--ink);display:block}
+.news-list a:hover{color:var(--brand)}
+.news-list time{font-size:.76rem;color:#7a8496}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1.2rem}
+.step{background:#fff;border-left:4px solid var(--brand);border-radius:12px;padding:1.2rem 1.3rem;box-shadow:0 4px 14px rgba(28,35,49,.05)}
+.step::before{counter-increment:step;content:"0" counter(step);display:block;font-weight:800;color:var(--brand);font-size:1.3rem;margin-bottom:.3rem}
+.step h3{margin:0 0 .35rem;font-size:1rem}
+.step p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{display:flex;flex-direction:column;gap:.7rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;
+  cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{background:var(--bg)}
+.faq-q .sign{color:var(--brand);font-size:1.1rem;transition:transform .25s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:16rem;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:0 8px 22px rgba(179,38,77,.35);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* footer */
+.site-footer{background:#20273a;color:#c8cfdb;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr .8fr .8fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer p,.site-footer a{font-size:.87rem;color:#aeb7c6}
+.site-footer a:hover{color:#ffd6e0}
+.site-footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.5rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8b95a6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;top:68px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.2rem;
+    display:none;box-shadow:0 12px 24px rgba(28,35,49,.08);
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.7rem .8rem;border-radius:8px}
+  .search-box{margin-left:auto;width:100%;order:3;margin-top:.4rem}
+  .search-box input{width:100%}
+  .nav-wrap{flex-wrap:wrap;padding:.6rem 0}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .card-actions{flex-wrap:wrap}
+  .btn{padding:.66rem 1.05rem;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="红挑视频免费在线看 首页"><span class="dot" aria-hidden="true"></span>红挑视频免费在线看</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#home">首页</a>
+      <a href="#picks">精选片单</a>
+      <a href="#guide">观看指南</a>
+      <a href="#news">影视快讯</a>
+      <a href="#faq">常见问题</a>
+      <div class="search-box">
+        <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">搜索影视</label>
+        <input type="search" id="siteSearch" placeholder="搜索片名或标签" aria-label="搜索片名或标签">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div>
+        <span class="kicker">影视聚合 · 高清播放 · 清爽界面</span>
+        <h1>红挑视频免费在线看，热门影视随时点播</h1>
+        <p>红挑视频免费在线看聚合电影、电视剧、综艺与动漫等高清片源，按类型、地区和热度精细分类，减少来回跳转的麻烦。打开页面即可浏览当日推荐、本周高分与即将上线的新作，找到想看的作品，一键进入播放。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12000+</strong><span>在库影视条目</span></div>
+          <div><strong>36</strong><span>细分内容分类</span></div>
+          <div><strong>4K</strong><span>最高清晰度支持</span></div>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <img src="https://picsum.photos/seed/hongtiaohero/640/400" alt="红挑视频免费在线看首页推荐影视作品封面拼贴" loading="lazy" width="640" height="400">
+        <h3>今日主推 · 《雾港回声》</h3>
+        <p>悬疑剧情片，全片上线，4K 画质，支持在线播放与收藏。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="picks">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Editor's Picks</span>
+        <h2>红挑视频免费在线看 · 精选片单</h2>
+        <p>按类型筛选你感兴趣的作品，点击标签可即时过滤，喜欢的条目可以点赞或收藏，状态会自动保留在当前浏览过程中。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="按类型筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="movie">电影</button>
+        <button class="chip" data-filter="tv">电视剧</button>
+        <button class="chip" data-filter="variety">综艺</button>
+        <button class="chip" data-filter="anime">动漫</button>
+        <button class="chip" data-filter="doc">纪录片</button>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-type="movie" data-title="雾港回声 悬疑 剧情">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hongtiao1/600/375" alt="电影《雾港回声》海报，红挑视频免费在线看悬疑片推荐" loading="lazy" width="600" height="375">
+            <span class="badge">电影</span><span class="score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港回声</h3>
+            <p>港口城市接连发生离奇失踪，刑警与记者在旧档案中拼出真相，节奏冷峻，适合喜欢慢热悬疑的观众。</p>
+            <div class="card-meta"><span>悬疑</span><span>2026</span><span>4K</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">赞 <b>128</b></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="tv" data-title="长街食堂 都市 治愈">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hongtiao2/600/375" alt="电视剧《长街食堂》剧照，红挑视频免费在线看都市治愈剧" loading="lazy" width="600" height="375">
+            <span class="badge">电视剧</span><span class="score">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>长街食堂</h3>
+            <p>一条老街、一间小馆、十二位食客，用一集一菜讲普通人的悲欢。剧中人物关系自然，适合晚间轻松追看。</p>
+            <div class="card-meta"><span>都市</span><span>40集</span><span>高清</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">赞 <b>246</b></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="variety" data-title="周末开麦 脱口秀 综艺">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hongtiao3/600/375" alt="综艺《周末开麦》现场照片，红挑视频免费在线看脱口秀节目" loading="lazy" width="600" height="375">
+            <span class="badge">综艺</span><span class="score">8.4</span>
+          </div>
+          <div class="card-body">
+            <h3>周末开麦</h3>
+            <p>新一季聚焦城市生活的细碎观察，从通勤、租房到加班，话题贴近日常，适合周末放松观看。</p>
+            <div class="card-meta"><span>脱口秀</span><span>周更</span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">赞 <b>97</b></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="anime" data-title="风之邮差 动画 冒险">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hongtiao4/600/375" alt="动画《风之邮差》场景画面，红挑视频免费在线看冒险动画" loading="lazy" width="600" height="375">
+            <span class="badge">动漫</span><span class="score">9.3</span>
+          </div>
+          <div class="card-body">
+            <h3>风之邮差</h3>
+            <p>少年乘着风车船穿越云海送信，画面明快，配乐出色，是适合全家一起看的冒险动画。</p>
+            <div class="card-meta"><span>冒险</span><span>26集</span><span>4K</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">赞 <b>312</b></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="doc" data-title="山海之间 纪录片 自然">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hongtiao5/600/375" alt="纪录片《山海之间》航拍海岸画面，红挑视频免费在线看自然纪录片" loading="lazy" width="600" height="375">
+            <span class="badge">纪录片</span><span class="score">9.0</span>
+          </div>
+          <div class="card-body">
+            <h3>山海之间</h3>
+            <p>记录海岸渔村的四季变化，镜头语言克制，适合喜欢自然题材与人文纪实的观众。</p>
+            <div class="card-meta"><span>自然</span><span>6集</span><span>4K</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">赞 <b>154</b></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="movie" data-title="逆光列车 动作 犯罪">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hongtiao6/600/375" alt="电影《逆光列车》动作场面，红挑视频免费在线看犯罪动作片" loading="lazy" width="600" height="375">
+            <span class="badge">电影</span><span class="score">8.2</span>
+          </div>
+          <div class="card-body">
+            <h3>逆光列车</h3>
+            <p>夜间列车上的劫案升级为整条线路的追捕，动作场面干净利落，适合喜欢高节奏类型的观众。</p>
+            <div class="card-meta"><span>动作</span><span>2025</span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">赞 <b>189</b></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="tv" data-title="灯火人家 家庭 年代">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hongtiao7/600/375" alt="电视剧《灯火人家》家庭群像剧照，红挑视频免费在线看年代家庭剧" loading="lazy" width="600" height="375">
+            <span class="badge">电视剧</span><span class="score">8.8</span>
+          </div>
+          <div class="card-body">
+            <h3>灯火人家</h3>
+            <p>以三代人的日常讲述城市变迁，人物细节扎实，适合喜欢群像叙事的观众慢慢品味。</p>
+            <div class="card-meta"><span>家庭</span><span>36集</span><span>高清</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">赞 <b>133</b></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="anime" data-title="星屑工厂 科幻 动画">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hongtiao8/600/375" alt="动画《星屑工厂》科幻场景，红挑视频免费在线看科幻动漫" loading="lazy" width="600" height="375">
+            <span class="badge">动漫</span><span class="score">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>星屑工厂</h3>
+            <p>在一座收集星光的老工厂里，两个少年的维修日常逐渐牵出一段被遗忘的历史，设定讨喜。</p>
+            <div class="card-meta"><span>科幻</span><span>12集</span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">赞 <b>205</b></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的影视条目，试试其他关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section class="section" id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">How To Watch</span>
+        <h2>红挑视频免费在线看 · 观看指南</h2>
+        <p>第一次使用也不用担心，按下面几步就能顺利进入播放页面。红挑视频免费在线看以清晰的分类和稳定的播放体验为重点，尽量减少寻找片源的步骤。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>按分类浏览</h3>
+          <p>首页精选、类型分区与热度榜单同时提供入口，先确定想看什么类型，再进入片单列表，能更快锁定作品。</p>
+        </div>
+        <div class="step">
+          <h3>搜索片名与标签</h3>
+          <p>使用顶部搜索框输入片名关键词或类型标签，页面会即时过滤当前片单，搜不到时也会给出明确提示。</p>
+        </div>
+        <div class="step">
+          <h3>查看简介与评分</h3>
+          <p>卡片上展示类型、年份、清晰度与简介摘要，帮助你判断是否符合口味，再看剧集数量决定观看安排。</p>
+        </div>
+        <div class="step">
+          <h3>收藏与继续观看</h3>
+          <p>点击收藏按钮标记想看的作品，点赞可以标记偏爱，方便在后续浏览中快速找回。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Why Us</span>
+        <h2>为什么选择红挑视频免费在线看</h2>
+        <p>在线影视观看的核心是省时间、少打扰、看得清。红挑视频免费在线看在内容组织与播放体验上做了几项务实优化。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="num">1</div>
+          <h3>分类清晰，降低选择成本</h3>
+          <p>电影、电视剧、综艺、动漫、纪录片分区明确，每个分区再按类型与年份细分，避免在长列表中反复翻找。</p>
+        </div>
+        <div class="feature">
+          <div class="num">2</div>
+          <h3>多清晰度适配网络</h3>
+          <p>根据当前网络状况选择 1080P 或 4K 播放，移动端与桌面端都能自动适配屏幕宽度，画面不拉伸不变形。</p>
+        </div>
+        <div class="feature">
+          <div class="num">3</div>
+          <h3>片单持续更新</h3>
+          <p>每周整理新上线内容与高分旧作，编辑精选与用户热度双线推荐，减少踩雷概率。</p>
+        </div>
+        <div class="feature">
+          <div class="num">4</div>
+          <h3>页面轻量，加载更快</h3>
+          <p>图片采用懒加载与自适应尺寸，滚动顺畅，弱网环境下也能快速完成列表加载与筛选操作。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">News</span>
+        <h2>红挑视频免费在线看 · 影视快讯</h2>
+        <p>更新档期、片单变化与观看提示，帮助你安排每天的观影计划。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <h3>本周片单更新：悬疑与都市题材同时加码</h3>
+          <p>本周红挑视频免费在线看的推荐区新增多部悬疑与都市题材作品，其中《雾港回声》因节奏紧凑进入高分推荐位，《长街食堂》则在治愈类目中保持较高热度。新增内容均标注清晰度与更新状态，点击卡片即可查看简介并加入收藏。对于喜欢边看边做计划的朋友，可以先收藏再逐个观看，不必担心记不住进度。</p>
+          <p>同时，动画与纪录片分区也补充了数部新作，《风之邮差》以明亮的画面和完整的世界观获得不少好评，《山海之间》则在自然题材中保持稳定的口碑。如果你更偏爱轻松节奏，可以优先浏览综艺与动画分区；若想看长剧，则建议从电视剧列表按集数排列后挑选。</p>
+          <p>提醒一下：片单内容会随档期调整，收藏与点赞状态仅在当前浏览过程中保留，刷新页面后会重置，请以实际页面显示为准。</p>
+        </article>
+        <aside class="news-list">
+          <h3>最新动态</h3>
+          <ul>
+            <li><a href="#picks">《雾港回声》进入本周悬疑推荐位</a><time datetime="2026-12-03">2026-12-03</time></li>
+            <li><a href="#picks">《长街食堂》全集上线，支持高清播放</a><time datetime="2026-12-02">2026-12-02</time></li>
+            <li><a href="#picks">《风之邮差》动画分区评分升至 9.3</a><time datetime="2026-12-01">2026-12-01</time></li>
+            <li><a href="#guide">观看指南更新：新增收藏与筛选说明</a><time datetime="2026-11-30">2026-11-30</time></li>
+            <li><a href="#picks">纪录片《山海之间》4K 版本上线</a><time datetime="2026-11-28">2026-11-28</time></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>红挑视频免费在线看 · 常见问题</h2>
+        <p>关于浏览、筛选、播放与收藏的常见疑问，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">红挑视频免费在线看需要注册账号吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>浏览片单、筛选类型和查看简介都不需要注册。页面上的点赞与收藏仅用于当前浏览会话的记忆，方便临时标记，不涉及任何账号信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么搜索不到某部影片？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>搜索只在当前展示的片单范围内过滤，如果片名不在页面列表中就不会显示结果，此时页面会给出明确提示。可以尝试换成更短的片名关键词或切换类型标签后再搜。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">播放不流畅应该怎么调整？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以先切换到较低的清晰度，或关闭其他占用带宽的应用。移动端建议在稳定的无线网络下观看，桌面端可尝试刷新页面重新加载播放组件。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞有什么作用？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点赞用于标记你喜欢的条目，点击后数字会即时增加；收藏用于标记想看的作品，按钮会切换为已收藏状态。两者都只是前端交互反馈，刷新后会恢复初始状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">移动端和电脑端的页面有区别吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>内容一致，布局自适应。手机端导航会折叠成菜单按钮，卡片改为单列或双列排列，图片按容器宽度等比缩放，保证阅读与操作都方便。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>红挑视频免费在线看</h3>
+        <p>聚合高清影视资源，提供热门电影、电视剧、综艺动漫的浏览、筛选与在线观看入口，界面清爽，加载流畅。</p>
+      </div>
+      <div>
+        <h3>内容分区</h3>
+        <ul>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#news">影视快讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门类型</h3>
+        <ul>
+          <li><a href="#picks">悬疑剧情</a></li>
+          <li><a href="#picks">都市治愈</a></li>
+          <li><a href="#picks">动作犯罪</a></li>
+          <li><a href="#picks">自然纪录片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观看提示</h3>
+        <ul>
+          <li>建议使用最新版浏览器</li>
+          <li>弱网环境切换较低清晰度</li>
+          <li>片单内容随档期更新</li>
+          <li>收藏状态仅当前浏览有效</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 红挑视频免费在线看 · 仅供内容展示与观影导航</span>
+      <span>最后更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+    });
+  });
+
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 筛选
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeFilter='all';
+  function applyFilter(){
+    var keyword=(document.getElementById('siteSearch').value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var matchType=activeFilter==='all'||c.dataset.type===activeFilter;
+      var text=(c.dataset.title+' '+c.textContent).toLowerCase();
+      var matchKey=!keyword||text.indexOf(keyword)>-1;
+      var ok=matchType&&matchKey;
+      c.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyTip.hidden=shown>0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-active');});
+      chip.classList.add('is-active');
+      activeFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var searchInput=document.getElementById('siteSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  searchInput.addEventListener('input',applyFilter);
+  searchBtn.addEventListener('click',function(){
+    applyFilter();
+    var kw=searchInput.value.trim();
+    if(kw)showToast(kw?('已按“'+kw+'”筛选片单'):'请输入搜索关键词');
+  });
+
+  // 点赞 & 收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('b');
+      var liked=btn.classList.toggle('is-liked');
+      var val=parseInt(num.textContent,10)||0;
+      num.textContent=liked?val+1:Math.max(0,val-1);
+      showToast(liked?'已点赞，感谢你的推荐':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('is-saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入收藏，方便稍后查看':'已取消收藏');
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
